@@ -5,12 +5,12 @@
   "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies": {
     "name": "FDA - Food Allergies",
     "hash": "8a38f0d11ab41bc3b1a1d00c3bf6b910f18ea1a913b6a3bd2d6b90e42ec59ddb",
-    "checkedAt": "2026-11-01"
+    "checkedAt": "2027-01-01"
   },
   "https://codex.fao.org/home": {
     "name": "Codex Alimentarius",
-    "hash": "e075a402acd1c75b04f665b83106136c5c0411f7d92e59b1ac1e6828236dd3b1",
-    "checkedAt": "2026-11-01"
+    "hash": "8987a92e6012d6e9fc3c31dd1c3c58029b57c922d03d4b9b5e4e3aaf26142b51",
+    "checkedAt": "2027-01-01"
   },
   "https://www.efsa.europa.eu/en/topics/topic/allergens": {
     "lastError": "2026-10-12: HTTP Error 404: Not Found"
@@ -21,11 +21,12 @@
   "https://www.efsa.europa.eu/en/safe2eat/food-allergens": {
     "name": "EFSA - Food allergens",
     "hash": "b2bbea2a27d6c2c9b1a5ef5b00bfed5b6abd55a65947e1dae07669967588db12",
-    "checkedAt": "2026-11-01"
+    "checkedAt": "2027-01-01"
   },
   "https://food.ec.europa.eu/safety/labelling-and-nutrition/food-information-consumers-legislation_en": {
     "name": "EU food information to consumers - legislation (Reg. 1169/2011 and amendments)",
     "hash": "e07c682f82b85e7d39788ca188651bc0cc7de4ebb478fc19391a95f173c76daa",
-    "checkedAt": "2026-11-01"
+    "checkedAt": "2026-11-01",
+    "lastError": "2027-01-01: https://food.ec.europa.eu/safety/labelling-and-nutrition/food-information-consumers-legislation_en: HTTP Error 429: Too Many Requests | https://publications.europa.eu/resource/celex/32011R1169: HTTP Error 400: "
   }
 }
